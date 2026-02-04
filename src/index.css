@@ -1,0 +1,21 @@
+:root {
+  /* Steampunk x Magic Palette */
+  --c-void: #121216;       /* Deepest background */
+  --c-metal: #1f2229;      /* Panel background */
+  --c-brass: #c5a059;      /* Primary Border/Accent */
+  --c-copper: #b87333;     /* Secondary Accent */
+  --c-magic: #00ffcc;      /* Magical Glow (Cyan) */
+  --c-parchment: #e0d8c3;  /* Text Color */
+  --c-danger: #ff4d4d;     /* Errors */
+  
+  --shadow-metal: 0 4px 6px rgba(0, 0, 0, 0.5);
+  --glow-magic: 0 0 10px rgba(0, 255, 204, 0.3);
+  
+  font-family: 'Georgia', serif; /* precise serif font for that "Grimoire" feel */
+}
+
+body {
+  margin: 0;
+  background-color: var(--c-void);
+  color: var(--c-parchment);
+}

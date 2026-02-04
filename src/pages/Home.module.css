@@ -1,0 +1,8 @@
+.container {
+  display: flex;
+  flex-direction: column;
+  gap: 30px; /* Space between the Welcome Box and the Books */
+  width: 100%;
+  max-width: 1200px;
+  margin: 0 auto;
+}

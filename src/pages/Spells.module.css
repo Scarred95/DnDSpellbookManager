@@ -1,0 +1,122 @@
+.pageContainer {
+    width: 100%;
+    max-width: 1200px; /* Stop it from getting TOO wide on 4k screens */
+    margin: 0 auto;    /* Center it */
+    padding: 0 20px;   /* Small side padding */
+}
+
+.header h1 {
+    font-size: 2.5rem;
+    color: var(--c-brass);
+    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+    margin-bottom: 0.5rem;
+    border-bottom: 2px solid var(--c-copper);
+    display: inline-block;
+    padding-bottom: 10px;
+}
+
+.header p {
+    color: #888;
+    font-style: italic;
+    margin-bottom: 30px;
+}
+
+.listContainer {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+    width: 100%; /* Crucial for fixing your width issue */
+}
+
+.levelSection {
+  margin-bottom: 60px; /* Big space between levels */
+}
+
+.levelHeader {
+    font-family: var(--font-heading);
+    color: var(--c-teal);
+    font-size: 1.8rem;
+    margin-bottom: 20px;
+    padding-bottom: 10px;
+    border-bottom: 1px solid var(--c-brass-dim);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    top: 0;
+    background-color: var(--c-void);
+    z-index: 5;
+    box-shadow: 0 4px 10px -5px rgba(0,0,0,0.5);
+}
+
+.spellGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+/* New Controls Container */
+.controls {
+    background: var(--c-metal);
+    padding: 20px;
+    border: 1px solid var(--c-brass-dim);
+    border-radius: 8px;
+    margin-bottom: 30px;
+    box-shadow: inset 0 0 20px rgba(0,0,0,0.5); /* Inner shadow for "panel" look */
+}
+
+/* Search Bar */
+.searchBar {
+    width: 100%;
+    padding: 12px;
+    margin-bottom: 20px;
+    background: rgba(0,0,0,0.3);
+    border: 1px solid var(--c-brass-dim);
+    color: var(--c-parchment);
+    font-family: var(--font-ui);
+    font-size: 1rem;
+    border-radius: 4px;
+}
+
+.searchBar:focus {
+    outline: none;
+    border-color: var(--c-teal);
+    box-shadow: 0 0 10px rgba(102, 252, 241, 0.2);
+}
+
+/* Filter Buttons Grid */
+.filterButtons {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.filterBtn {
+    background: transparent;
+    border: 1px solid var(--c-brass-dim);
+    color: #888;
+    padding: 8px 16px;
+    cursor: pointer;
+    border-radius: 4px;
+    font-family: var(--font-heading);
+    transition: all 0.2s;
+}
+
+.filterBtn:hover {
+    border-color: var(--c-brass);
+    color: var(--c-brass);
+}
+
+/* Active State (When button is selected) */
+.active {
+    background: var(--c-brass);
+    color: var(--c-void); /* Dark text on gold background */
+    border-color: var(--c-brass);
+    font-weight: bold;
+    box-shadow: 0 0 10px rgba(197, 160, 89, 0.4);
+}
+
+.loading {
+    color: var(--c-teal);
+    font-size: 1.2rem;
+    text-align: center;
+    margin: 40px 0;
+}

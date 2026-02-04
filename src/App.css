@@ -1,0 +1,86 @@
+/* src/App.css */
+
+:root {
+  /* --- PALETTE: Arcane Steampunk --- */
+  --c-void: #0b0c10;       /* Deepest Black/Blue */
+  --c-metal: #1f2833;      /* Dark Grey Metal */
+  --c-brass: #c5a059;      /* Gold/Brass details */
+  --c-brass-dim: #8a703e;  /* Darker Brass for borders */
+  --c-teal: #66fcf1;       /* Magic Glow (Cyan) */
+  --c-teal-dim: #45a29e;   /* Darker Cyan */
+  --c-parchment: #c5c6c7;  /* Text Color */
+  --c-danger: #ff4d4d;     /* Error Red */
+
+  /* --- FONTS --- */
+  /* Serif for headings (Grimoire feel), Sans for UI */
+  --font-heading: 'Georgia', 'Times New Roman', serif;
+  --font-ui: system-ui, -apple-system, sans-serif;
+}
+
+/* --- GLOBAL RESET --- */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: var(--c-void);
+  color: var(--c-parchment);
+  font-family: var(--font-ui);
+  line-height: 1.6;
+}
+
+/* --- TYPOGRAPHY --- */
+h1, h2, h3, h4 {
+  font-family: var(--font-heading);
+  color: var(--c-brass);
+  font-weight: normal; /* Vintage look */
+  letter-spacing: 0.05em;
+}
+
+a {
+  color: var(--c-teal);
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+a:hover {
+  color: var(--c-teal-dim);
+}
+
+/* --- CUSTOM SCROLLBAR (Webkit only) --- */
+/* Gives the app a polished, native app feel */
+::-webkit-scrollbar {
+  width: 10px;
+}
+
+::-webkit-scrollbar-track {
+  background: var(--c-void); 
+}
+
+::-webkit-scrollbar-thumb {
+  background: var(--c-metal); 
+  border: 1px solid var(--c-brass-dim);
+  border-radius: 5px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: var(--c-brass-dim); 
+}
+
+/* --- UTILITIES --- */
+/* The layout shell itself can stay global or move to App.module.css */
+/* We keep it here for simplicity as it wraps everything */
+.app-layout {
+  display: flex;
+  height: 100vh;
+  overflow: hidden; /* Prevents double scrollbars */
+}
+
+.main-content {
+  flex: 1;
+  overflow-y: auto; /* Only content scrolls, sidebar stays fixed */
+  padding: 40px;
+  background-image: radial-gradient(circle at top right, #1f2833 0%, #0b0c10 60%);
+}

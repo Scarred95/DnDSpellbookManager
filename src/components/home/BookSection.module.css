@@ -1,0 +1,186 @@
+.section {
+  background-color: var(--c-metal);
+  padding: 30px;
+  border-radius: 4px;
+  min-height: 300px; /* Give it some height so it looks substantial */
+  border: 1px solid #333;
+}
+
+.section h2 {
+  border-bottom: 1px solid var(--c-brass-dim);
+  padding-bottom: 15px;
+  margin-bottom: 25px;
+}
+
+.grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
+  gap: 20px;
+}
+
+/* The Empty State (Dashed Box) */
+.emptyState {
+  grid-column: 1 / -1; /* Stretch across the whole grid */
+  border: 2px dashed var(--c-brass-dim);
+  border-radius: 8px;
+  padding: 50px;
+  text-align: center;
+  color: #666;
+  background: rgba(0,0,0,0.2);
+}
+
+.emptyState p {
+  margin-bottom: 20px;
+  font-size: 1.1rem;
+}
+
+.headerRow {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid var(--c-brass-dim);
+  padding-bottom: 15px;
+  margin-bottom: 25px;
+}
+
+.section h2 {
+  border: none;
+  margin: 0;
+  padding: 0;
+}
+
+/* --- THE BOOK CARD --- */
+.bookCard {
+  background: var(--c-metal); /* Dark background */
+  border: 1px solid var(--c-brass-dim);
+  border-left: 6px solid var(--c-brass); /* The "Spine" of the book */
+  border-radius: 4px;
+  padding: 20px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  transition: transform 0.2s, box-shadow 0.2s;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.3);
+}
+
+.bookCard:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 0 15px rgba(197, 160, 89, 0.2); /* Gold glow */
+}
+
+.bookInfo {
+  display: flex;
+  flex-direction: column;
+}
+
+.bookTitle {
+  font-family: var(--font-heading);
+  font-size: 1.2rem;
+  color: #fff;
+  text-decoration: none;
+  margin-bottom: 5px;
+}
+
+.bookTitle:hover {
+  color: var(--c-teal);
+}
+
+.spellCount {
+  font-size: 0.85rem;
+  color: #888;
+}
+
+.deleteBtn {
+  background: none;
+  border: none;
+  cursor: pointer;
+  opacity: 0.3;
+  transition: opacity 0.2s;
+  font-size: 1.2rem;
+}
+
+.deleteBtn:hover {
+  opacity: 1;
+}
+
+/* --- FORM STYLES --- */
+.createForm {
+  background: rgba(0,0,0,0.2);
+  padding: 20px;
+  margin-bottom: 20px;
+  border-radius: 8px;
+  display: flex;
+  gap: 10px;
+  align-items: center;
+}
+
+.input {
+  flex: 1;
+  padding: 10px;
+  background: var(--c-void);
+  border: 1px solid var(--c-brass-dim);
+  color: var(--c-parchment);
+  border-radius: 4px;
+}
+
+.confirmBtn {
+  background: var(--c-teal-dim);
+  color: #fff;
+  border: none;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.cancelBtn {
+  background: transparent;
+  color: #888;
+  border: 1px solid #555;
+  padding: 10px 20px;
+  border-radius: 4px;
+  cursor: pointer;
+}
+
+.createButton {
+  background: transparent;
+  border: 1px solid var(--c-teal);
+  color: var(--c-teal);
+  padding: 8px 16px;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: all 0.2s;
+}
+
+.createButton:hover {
+  background: rgba(102, 252, 241, 0.1);
+}
+
+.activeCard {
+  border-color: var(--c-teal);
+  background: rgba(102, 252, 241, 0.05);
+  box-shadow: 0 0 15px rgba(102, 252, 241, 0.1);
+}
+
+.equipBtn {
+  margin-top: 8px;
+  background: transparent;
+  border: 1px solid #555;
+  color: #888;
+  padding: 4px 8px;
+  font-size: 0.8rem;
+  border-radius: 4px;
+  cursor: pointer;
+  align-self: flex-start;
+}
+
+.equipBtn:hover {
+  border-color: var(--c-brass);
+  color: var(--c-brass);
+}
+
+.equippedBadge {
+  margin-top: 8px;
+  font-size: 0.8rem;
+  color: var(--c-teal);
+  font-weight: bold;
+}

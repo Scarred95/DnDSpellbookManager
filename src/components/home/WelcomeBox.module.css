@@ -1,0 +1,75 @@
+.section {
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start; 
+  gap: 30px;
+  
+  background-color: var(--c-metal);
+  border: 1px solid var(--c-brass-dim);
+  border-left: 4px solid var(--c-brass);
+  padding: 40px;
+  border-radius: 4px;
+  box-shadow: var(--shadow-metal);
+}
+
+.welcomeText {
+  width: 100%;
+}
+
+.welcomeText h1 {
+    font-size: 3rem;
+    margin-bottom: 10px;
+    text-shadow: 0 4px 10px rgba(0,0,0,0.8);
+}
+
+.welcomeText p {
+    color: var(--c-parchment);
+    font-size: 1.1rem;
+    opacity: 0.8;
+}
+
+/* The "Spell of the Day" Mini-Card */
+.spellCard {
+    background: rgba(0, 0, 0, 0.3); /* Darker than the box */
+    padding: 24px;
+    width: 100%;
+    border: 1px solid var(--c-teal-dim);
+    border-radius: 8px;
+    box-shadow: 0 0 15px rgba(102, 252, 241, 0.05); /* Faint magic glow */
+    position: relative;
+    overflow: hidden;
+}
+
+/* A little "Magic" stripe at the top of the card */
+.spellCard::before {
+    content: '';
+    position: absolute;
+    top: 0; left: 0; right: 0;
+    height: 4px;
+    background: var(--c-teal);
+    box-shadow: 0 0 10px var(--c-teal);
+}
+
+.spellCard h3 {
+    font-size: 0.9rem;
+    color: var(--c-teal);
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin-bottom: 15px;
+}
+
+.spellTitle {
+    color: #fff;
+    font-size: 1.8rem;
+    font-family: var(--font-heading);
+    display: block;
+    margin-bottom: 5px;
+}
+
+.spellMeta {
+    color: var(--c-brass);
+    font-size: 0.85rem;
+    font-style: italic;
+    margin-bottom: 15px;
+    border-bottom: 1px solid rgba(255,255,255,0.1);
+}
